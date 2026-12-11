@@ -3,7 +3,7 @@
 Project P25, System on Chip (EC374TFD) Experiential Learning, RV College of Engineering
 
 Team: Dhanishta Nathan, Ayush Hegde (team leader), Aashrith A Rao  
-Guide: Veenadivya K
+Guide: Dr Soumya K B
 
 This is a multiply-accumulate unit in Verilog whose word length, binary point, accumulator width, rounding and saturation are parameters. It is checked bit by bit against a Python model, used inside a 16-tap FIR filter, and compared with a non-pipelined MAC on a Zynq XC7Z020.
 
