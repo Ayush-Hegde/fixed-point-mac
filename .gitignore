@@ -1,0 +1,7 @@
+build_*/
+results/
+__pycache__/
+*.jou
+*.log
+*.pb
+.Xil/
